@@ -25,7 +25,7 @@ for (singular, plural) in word_pairs:
     
 avg_plurality_vector = numpy.mean(plurality_vectors, axis=0)
 
-number_words = ["zero", "one", "two", "three", "four", "five", "plenty", "lots", "millions"]
+number_words = ["zero", "one", "two", "three", "four", "five", "plenty", "lots", "millions", "plural"]
 dot_products = []
 
 for number_word in number_words:

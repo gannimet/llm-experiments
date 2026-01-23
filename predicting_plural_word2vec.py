@@ -7,7 +7,7 @@ word_pairs = [
     ("dog", "dogs"),
     ("tree", "trees"),
     ("explanation", "explanations"),
-    ("mouse", "mice"),
+    ("car", "cars"),
     ("marathon", "marathons"),
     ("game", "games"),
     ("foot", "feet"),
@@ -24,7 +24,7 @@ for (singular, plural) in word_pairs:
     
 avg_plurality_vector = numpy.mean(plurality_vectors, axis=0)
 
-new_singular_word = word2vec_model['car']
+new_singular_word = word2vec_model['mouse']
 predicted_plural_word = new_singular_word + avg_plurality_vector
 
 similar_words = word2vec_model.similar_by_vector(predicted_plural_word, topn=10)
